@@ -27,6 +27,7 @@
 | identities/ultima-markets.md | Ultima Markets | كحلي ليلي + ليموني `#C8FF00`، شريط عنوان مائل |
 | identities/apc-prime.md | APC PRIME | فاتح: أبيض + أخضر `#4CAF00`، عنصر 3D على قاعدة |
 | identities/startrader-v3.md | STARTRADER v3 | كحلي + تركواز `#16E9D7`، سطر أبيض + سطر تركواز |
+| identities/qfx-group.md | QFX GROUP | أسود `#07090C` + ذهبي `#D4AF37`، تدرج ذهبي للكلمة المفتاحية |
 
 ## الفيديوهات
 | الملف | الفيديو |
@@ -43,3 +44,4 @@
 | 1r-partner-program-reel-v3.mp4 | برنامج الشراكة · 1R Partners · خلفية ثابتة (المعتمد) |
 | apc-prime-accounts.mp4 | حسابات APC Prime · بطاقات زجاجية · موسيقى فقط |
 | chf-shock-2015-editorial.mp4 | يوم الفرنك السويسري 2015 · قصة تحريرية · بلا براند (تجربة أسلوب) · صوت عراقي |
+| chf-shock-2015-qfx.mp4 | يوم الفرنك السويسري 2015 · قصة تحريرية · هوية QFX GROUP · صوت عراقي |

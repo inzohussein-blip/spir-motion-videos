@@ -1,0 +1,28 @@
+{
+  "vo_offset": 0.5,
+  "duration": 45.0,
+  "fps": 30,
+  "note": "times are VO-relative (seconds in vo.mp3); the scene adds vo_offset. Word times from ElevenLabs alignment.",
+  "scenes": [
+    {"id":1, "start":0.0,  "end":5.0,  "img":"img/01.jpg", "in":"focus", "out":"fog"},
+    {"id":2, "start":5.0,  "end":11.06,"img":"img/02.jpg", "in":"fog",   "out":"blur"},
+    {"id":3, "start":11.06,"end":14.1, "img":"img/03.jpg", "in":"cut",   "out":"blur"},
+    {"id":4, "start":14.1, "end":17.3, "img":"img/04.jpg", "in":"focus", "out":"cut"},
+    {"id":5, "start":17.3, "end":22.1, "img":"img/05.jpg", "in":"cut",   "out":"cut"},
+    {"id":6, "start":22.1, "end":26.42,"img":"img/06.jpg", "in":"cut",   "out":"cut"},
+    {"id":7, "start":26.42,"end":32.9, "img":"img/07.jpg", "in":"focus", "out":"fog"},
+    {"id":8, "start":32.9, "end":39.95,"img":"img/08.jpg", "in":"fog",   "out":"blur"},
+    {"id":9, "start":39.95,"end":44.5, "img":null,         "in":"blur",  "out":"end"}
+  ],
+  "cues": {
+    "s1_date":0.08, "s1_city":3.44,
+    "s2_l1":5.2, "s2_line":8.0, "s2_l2":10.0, "s2_tag":8.56,
+    "s3_l1":11.12, "s3_paper":11.5, "s3_hl":12.64, "s3_l2":13.2,
+    "s4_l1":14.288, "s4_l2":15.2, "s4_break":16.48,
+    "s5_l1":17.493, "s5_l2":18.72, "s5_chart":17.6, "s5_drop":18.0, "s5_parity":20.72,
+    "s6_l1":22.224, "s6_l2":23.52,
+    "s7_l1":26.48, "s7_l2":27.4, "s7_tag":28.05, "s7_num":30.64,
+    "s8_l1":33.867, "s8_l2":35.68, "s8_b1":37.12, "s8_b2":38.427,
+    "s9_date":40.3, "s9_title":41.0, "s9_src":41.8, "s9_risk":42.0
+  }
+}
