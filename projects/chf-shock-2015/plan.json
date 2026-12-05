@@ -1,0 +1,141 @@
+{
+  "slug": "chf-shock-2015",
+  "title": "يوم الفرنك السويسري · 15 يناير 2015",
+  "style": "motion/style-editorial-story.md",
+  "brand": null,
+  "accent": "#DAD000",
+  "voice": {
+    "name": "مؤمل العباس",
+    "voice_id": "27t8HdkwF7812XrcB2Ua",
+    "model": "eleven_v4"
+  },
+  "target_duration_s": [
+    45,
+    52
+  ],
+  "shared_element": "الخط الأصفر 1.20: قمة السد، ثم أرضية الشارت، ثم ينكسر",
+  "hero": "رجل بمعطف صوفي رمادي داكن، يظهر من الخلف فقط، بلا وجه",
+  "scenes": [
+    {
+      "id": 1,
+      "rel": "open",
+      "vo": "خمستعش يناير، ألفين وخمستعش… صباح عادي بزيورخ.",
+      "screen": [
+        "JANUARY 15",
+        "2015",
+        "زيورخ · سويسرا"
+      ],
+      "plate": "zurich",
+      "motion": "rack-focus in, push-in 4%"
+    },
+    {
+      "id": 2,
+      "rel": "jump",
+      "vo": "من ألفين وحدعش، البنك المركزي السويسري حاط حد… اليورو ما ينزل تحت فرنك وعشرين.",
+      "screen": [
+        "حدٌّ أدنى",
+        "1.20",
+        "tag: EUR/CHF · منذ 2011"
+      ],
+      "plate": "dam",
+      "motion": "fog in, accent line on dam crest"
+    },
+    {
+      "id": 3,
+      "rel": "detail",
+      "vo": "وقبل ثلث أيام بس… أكدوا إن الحد باقي.",
+      "screen": [
+        "قبل 3 أيام",
+        "«الحد باقٍ»",
+        "highlight on newspaper headline"
+      ],
+      "plate": "newspaper",
+      "motion": "paper slides in, highlighter"
+    },
+    {
+      "id": 4,
+      "rel": "contrast",
+      "vo": "وبنفس الصبح… بدون أي إنذار… شالوا الحد.",
+      "screen": [
+        "صباح الخميس",
+        "بلا إنذار"
+      ],
+      "plate": "dam-burst",
+      "motion": "rack-focus in, accent line breaks"
+    },
+    {
+      "id": 5,
+      "rel": "detail",
+      "vo": "الفرنك قفز قرابة ثلاثين بالمية… واليورو صار أرخص من فرنك واحد.",
+      "screen": [
+        "الفرنك قفز",
+        "≈30%",
+        "chart 1.20 → <1.00"
+      ],
+      "plate": "desk",
+      "motion": "chart draws, floor line snaps"
+    },
+    {
+      "id": 6,
+      "rel": "continue",
+      "vo": "أوامر وقف الخسارة ما تنفّذت بسعرها… لأن السوق ما بيه مشتري.",
+      "screen": [
+        "وقف الخسارة",
+        "لم يُنفَّذ بسعره"
+      ],
+      "plate": "umbrella",
+      "motion": "push-in 5%"
+    },
+    {
+      "id": 7,
+      "rel": "continue",
+      "vo": "حسابات صارت بالسالب… ووسيط واحد، الديون على عملاءه وصلت ميتين وخمسة وعشرين مليون دولار.",
+      "screen": [
+        "أرصدة سالبة",
+        "tag: $225M · وسيط واحد"
+      ],
+      "plate": "office",
+      "motion": "rack-focus, tag types"
+    },
+    {
+      "id": 8,
+      "rel": "jump",
+      "vo": "الدرس؟ الحماية اللي تعتمد عليها اليوم… ممكن تنشال باچر. خلّ رافعتك صغيرة، ومخاطرتك محسوبة.",
+      "screen": [
+        "الحماية اليوم",
+        "قد تُرفع غداً",
+        "رافعة أصغر · مخاطرة محسوبة"
+      ],
+      "plate": "lake",
+      "motion": "fog in, slow push-in"
+    },
+    {
+      "id": 9,
+      "rel": "close",
+      "vo": null,
+      "screen": [
+        "15.01.2015",
+        "يوم الفرنك السويسري",
+        "المصادر: SNB · Swissinfo · CNN Money",
+        "محتوى تعليمي، ليس توصية. التداول ينطوي على مخاطر عالية."
+      ],
+      "plate": "paper-texture (CSS)",
+      "motion": "blur out, end card"
+    }
+  ],
+  "sources": {
+    "floor_1_20_since_2011_ended_2015_01_15": [
+      "https://www.bis.org/review/r150116a.htm",
+      "https://www.swissinfo.ch/eng/business/swiss-national-bank-scraps-exchange-rate-ceiling/41217364"
+    ],
+    "danthine_monday_cornerstone": "https://www.swissinfo.ch/eng/business/swiss-national-bank-scraps-exchange-rate-ceiling/41217364",
+    "franc_up_about_30pct": "https://www.irishtimes.com/business/markets/swiss-franc-soars-against-euro-after-currency-cap-removed-1.2068320",
+    "fxcm_225m_negative_balances": "https://money.cnn.com/2015/01/16/investing/swiss-currency-fxcm/",
+    "thursday_morning": "https://etoro.com/blog/markets/15012015/breaking-news-swiss-franc"
+  },
+  "unverified_avoided": [
+    "exact intraday low (sources 0.80–0.97)",
+    "'within minutes' timing",
+    "10:30 announcement time"
+  ]
+}

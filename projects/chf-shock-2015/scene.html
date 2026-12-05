@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>CHF shock 2015 — editorial story</title>
+<style>
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-VF.ttf) format("truetype");font-weight:160 700}
+@font-face{font-family:Plex;src:url(fonts/IBMPlexSansArabic-SemiBold.ttf) format("truetype");font-weight:600}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--accent:#DAD000;--red:#E5484D;--ink:#141414}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0b0b}
+#stage{position:absolute;inset:0;overflow:hidden}
+.plate{position:absolute;left:50%;top:50%;width:1242px;height:2208px;margin:-1104px 0 0 -621px;background-size:cover;background-position:center;will-change:transform,filter;display:none}
+#paperbg{position:absolute;inset:0;display:none;
+  background:radial-gradient(ellipse at 50% 38%,#7a4a2a 0%,#5a331c 45%,#2e190d 100%)}
+#paperbg::after{content:"";position:absolute;inset:0;opacity:.18;
+  background-image:linear-gradient(rgba(255,230,200,.25) 1px,transparent 1px),linear-gradient(90deg,rgba(255,230,200,.25) 1px,transparent 1px);background-size:36px 36px}
+#fog{position:absolute;inset:0;width:1080px;height:1920px;filter:blur(10px);pointer-events:none}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 50%,rgba(0,0,0,.55) 100%)}
+#topshade{position:absolute;left:0;right:0;top:0;height:900px;pointer-events:none;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0))}
+.hl{position:absolute;left:90px;right:90px;top:290px;text-align:center;color:#fff;text-shadow:0 4px 26px rgba(0,0,0,.6),0 1px 3px rgba(0,0,0,.5)}
+.hl .a{font:600 66px/1.25 Readex;min-height:84px}
+.hl .b{font:700 136px/1.15 Readex;color:var(--accent);min-height:156px}
+.hl .b.red{color:var(--red)}
+.latin{font-family:Mont!important;font-weight:800!important;letter-spacing:1px}
+.tag{position:absolute;background:var(--accent);color:#111;font:700 40px/1 Readex;padding:18px 28px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.tag span{display:inline-block}
+.sub{position:absolute;left:120px;right:120px;text-align:center;color:#fff;font:600 40px/1.4 Readex;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+#clip{position:absolute;left:150px;width:780px;top:930px;padding:40px 46px 46px;background:#efe6d2;color:var(--ink);
+  box-shadow:0 30px 60px rgba(0,0,0,.5);transform-origin:50% 50%}
+#clip .d{font:600 28px/1 Plex;color:#6a5f4c;border-bottom:2px solid #1c1c1c;padding-bottom:16px;margin-bottom:22px}
+#clip .h{font:700 54px/1.45 Readex}
+#clip .mark{background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:right 60%;background-size:0% 70%;padding:0 6px}
+#chart{position:absolute;left:100px;top:760px;width:880px;height:600px;background:rgba(8,8,10,.74);border-radius:28px;border:1.5px solid rgba(255,255,255,.12)}
+#chart svg{position:absolute;inset:0}
+#chart .note{position:absolute;bottom:22px;left:30px;font:600 28px/1 Readex;color:#b9b2a2}
+#num{position:absolute;left:0;right:0;top:1010px;text-align:center;font:800 168px/1 Mont;color:var(--red);text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#end{position:absolute;inset:0;display:none;text-align:center;color:#fff}
+#end .date{position:absolute;left:0;right:0;top:640px;font:800 132px/1 Mont;color:var(--accent);letter-spacing:2px}
+#end .ttl{position:absolute;left:0;right:0;top:820px;font:700 76px/1.2 Readex}
+#end .src{position:absolute;left:120px;right:120px;top:1110px;font:600 30px/1.5 Readex;color:#e6d7c2}
+#end .risk{position:absolute;left:120px;right:120px;top:1200px;font:600 32px/1.5 Readex;color:#fff}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="paperbg"></div>
+  <div class="plate" id="p1"></div><div class="plate" id="p2"></div><div class="plate" id="p3"></div><div class="plate" id="p4"></div>
+  <div class="plate" id="p5"></div><div class="plate" id="p6"></div><div class="plate" id="p7"></div><div class="plate" id="p8"></div>
+  <div id="topshade"></div>
+
+  <svg id="floor" width="1080" height="1920" style="position:absolute;inset:0;pointer-events:none">
+    <line id="fl1" x1="540" x2="980" stroke="#DAD000" stroke-width="8" stroke-linecap="round"/>
+    <line id="fl2" x1="100" x2="540" stroke="#DAD000" stroke-width="8" stroke-linecap="round"/>
+  </svg>
+  <div class="tag" id="tag2"><span></span></div>
+
+  <div id="clip"><div class="d">12 يناير 2015</div>
+    <div class="h">نائب رئيس البنك المركزي السويسري: الحد الأدنى يبقى <span class="mark">«حجر الأساس»</span> لسياستنا</div></div>
+
+  <div id="chart">
+    <svg viewBox="0 0 880 600" width="880" height="600">
+      <line id="cfloor" x1="40" x2="840" stroke="#DAD000" stroke-width="6"/>
+      <text id="cfloorT" x="846" text-anchor="start" font-family="Mont" font-weight="800" font-size="30" fill="#DAD000" direction="ltr">1.20</text>
+      <line id="cpar" x1="40" x2="840" stroke="#ffffff" stroke-opacity=".7" stroke-width="3" stroke-dasharray="12 10"/>
+      <text id="cparT" x="846" font-family="Mont" font-weight="800" font-size="30" fill="#fff" direction="ltr">1.00</text>
+      <path id="cpath" fill="none" stroke="#E5484D" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    </svg>
+    <div class="note">رسم توضيحي</div>
+  </div>
+
+  <div class="tag" id="tag7"><span></span></div>
+  <div id="num"></div>
+  <div class="sub" id="sub7"></div>
+
+  <div id="probe" style="position:absolute;visibility:hidden;white-space:nowrap;top:0;left:0;font-weight:700;font-family:Readex"></div>
+  <div class="hl" id="hl"><div class="a" id="la"></div><div class="b" id="lb"></div></div>
+
+  <div id="end">
+    <div class="date">15.01.2015</div>
+    <div class="ttl" id="endttl"></div>
+    <div class="src" id="endsrc">المصادر: البنك الوطني السويسري (SNB) · Swissinfo · CNN Money</div>
+    <div class="risk" id="endrisk">محتوى تعليمي، ليس توصية. التداول ينطوي على مخاطر عالية.</div>
+  </div>
+
+  <canvas id="fog" width="216" height="384"></canvas>
+  <div id="vig"></div>
+  <canvas id="grain" width="540" height="960"></canvas>
+</div>
+
+<script>
+const OFF = 0.5;               // VO offset inside the video
+const S = [                    // scene windows in VO time (timing.json)
+  {id:1,s:0.0,e:5.0},{id:2,s:5.0,e:11.06},{id:3,s:11.06,e:14.1},{id:4,s:14.1,e:17.3},
+  {id:5,s:17.3,e:22.1},{id:6,s:22.1,e:26.42},{id:7,s:26.42,e:32.9},{id:8,s:32.9,e:39.95},{id:9,s:39.95,e:44.5}];
+const C = {s1_date:0.08,s1_city:3.44,s2_l1:5.2,s2_line:8.0,s2_l2:10.0,s2_tag:8.56,s3_l1:11.12,s3_paper:11.5,s3_hl:12.64,s3_l2:13.2,
+  s4_l1:14.288,s4_l2:15.2,s4_break:16.48,s5_l1:17.493,s5_l2:18.72,s5_chart:17.6,s5_drop:18.0,s5_parity:20.72,
+  s6_l1:22.224,s6_l2:23.52,s7_l1:26.48,s7_l2:27.4,s7_tag:28.05,s7_num:30.64,s8_l1:33.867,s8_l2:35.68,s8_b1:37.12,s8_b2:38.427,
+  s9_date:40.3,s9_title:41.0,s9_src:41.8,s9_risk:42.0};
+const FOG = [5.0, 32.9];                 // fog transitions (scene boundaries)
+const CREST = {2: 0.503, 4: 0.503};        // crest height of the dam as fraction of plate height (set from the images)
+const PUSH = {1:.05,2:.04,3:.05,4:.06,5:.05,6:.05,7:.045,8:.05};
+
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const quint = k => 1-Math.pow(1-clamp(k),5);
+const eio = k => {k=clamp(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2};
+const prog = (t,a,d)=>clamp((t-a)/d);
+const type = (txt,t,t0,cps=20)=> t<t0 ? '' : Array.from(txt).slice(0, Math.floor((t-t0)*cps)+1).join('');
+
+// ---------- static grain (generated once, seeded) ----------
+(function(){let s=1234567;const r=()=>((s=(s*1103515245+12345)&0x7fffffff)/0x7fffffff);
+  const g=$('grain').getContext('2d'),im=g.createImageData(540,960);
+  for(let i=0;i<im.data.length;i+=4){const v=128+(r()-.5)*90;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255}
+  g.putImageData(im,0,0);})();
+
+// ---------- deterministic value noise for fog ----------
+function hash(x,y){let h=x*374761393+y*668265263;h=(h^(h>>>13))*1274126177;return ((h^(h>>>16))>>>0)/4294967295}
+function vnoise(x,y){const xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi,u=xf*xf*(3-2*xf),v=yf*yf*(3-2*yf);
+  const a=hash(xi,yi),b=hash(xi+1,yi),c=hash(xi,yi+1),d=hash(xi+1,yi+1);return a+(b-a)*u+(c-a)*v+(a-b-c+d)*u*v}
+function fbm(x,y){let s=0,a=.5,f=1;for(let i=0;i<4;i++){s+=a*vnoise(x*f,y*f);f*=2;a*=.5}return s}
+const fctx=$('fog').getContext('2d'), fimg=fctx.createImageData(216,384);
+function drawFog(d,t){
+  if(d<=0.001){ $('fog').style.display='none'; return; }
+  $('fog').style.display='block';
+  const D=fimg.data;
+  for(let y=0;y<384;y++)for(let x=0;x<216;x++){
+    const n=fbm(x/48+t*0.35, y/48-t*0.22);
+    const a=0.93*clamp((d*1.9-0.45)+(n-0.5)*1.3);
+    const i=(y*216+x)*4; const c=200+n*34;
+    D[i]=c;D[i+1]=c+3;D[i+2]=c+9;D[i+3]=a*255;
+  }
+  fctx.putImageData(fimg,0,0);
+}
+function fogDensity(T){ // rises 0.45s before the boundary, clears 0.6s after it
+  let d=0; for(const b of FOG){ if(T>b-0.45&&T<=b) d=Math.max(d,eio((T-(b-0.45))/0.45)); if(T>b&&T<b+0.6) d=Math.max(d,1-eio((T-b)/0.6)); } return d; }
+
+function sceneAt(T){ for(const s of S) if(T>=s.s && T<s.e) return s; return S[S.length-1]; }
+function show(id,on){ $(id).style.display=on?'block':'none'; }
+function ent(el,t,t0,dy=24,dur=.5){ const k=quint(prog(t,t0,dur)); el.style.opacity=k; el.style.transform=`translateY(${(1-k)*dy}px)`; return k; }
+
+function setHL(a,b,opts={}){
+  $('la').textContent=a; $('lb').textContent=b;
+  $('la').className='a'+(opts.latinA?' latin':''); $('lb').className='b'+(opts.red?' red':'')+(opts.latinB?' latin':'');
+  $('hl').style.opacity=opts.op??1;
+  // auto-shrink so the full keyword (not the typed part) stays on one line
+  const full=opts.fullB||b; const lb=$('lb'); let size=136; lb.style.fontSize=size+'px';
+  const probe=$('probe'); probe.className=lb.className; probe.textContent=full;
+  while(size>84){ probe.style.fontSize=size+'px'; if(probe.scrollWidth<=880) break; size-=8; }
+  lb.style.fontSize=size+'px';
+}
+
+window.render = function(time){
+  const T = time - OFF;                      // VO time
+  const sc = sceneAt(T), t = T;
+  // ---- plates ----
+  for(let i=1;i<=8;i++){ const el=$('p'+i); const on = sc.id===i; el.style.display=on?'block':'none';
+    if(!on) continue;
+    const k=eio((T-sc.s)/(sc.e-sc.s)); const sc0=1080/1242; const z=sc0*(1+PUSH[i]*k);
+    let blur=0;
+    if((i===1||i===4||i===7) && T-sc.s<0.6) blur=14*(1-eio((T-sc.s)/0.6));      // rack focus in
+    if((i===2||i===3) && sc.e-T<0.35) blur=Math.max(blur,14*eio(1-(sc.e-T)/0.35)); // blur out
+    if(i===8 && sc.e-T<0.45) blur=Math.max(blur,16*eio(1-(sc.e-T)/0.45));
+    el.style.transform=`scale(${z})`; el.style.filter=blur?`blur(${blur}px)`:'none';
+  }
+  show('paperbg', sc.id===9);
+  $('topshade').style.display = sc.id===9?'none':'block';
+
+  // reset overlays
+  ['floor','tag2','clip','chart','tag7','num','sub7','end'].forEach(id=>show(id,false));
+  $('hl').style.opacity=1; $('hl').style.transform='none';
+
+  if(T < 0){ setHL('',''); }
+  else if(sc.id===1){
+    setHL(type('JANUARY 15',t,C.s1_date,12), type('2015',t,C.s1_date+0.9,8), {latinA:true,latinB:true,fullB:'2015'});
+    show('sub7',T>=C.s1_city); const s=$('sub7'); s.style.top='640px'; s.textContent=type('زيورخ · سويسرا',t,C.s1_city,18);
+    s.style.opacity=1; s.style.transform='none';
+  }
+  else if(sc.id===2 || sc.id===4){
+    const y = 960 + (CREST[sc.id]-0.5)*2208*(1080/1242);   // crest y in frame (ignores push-in; small)
+    show('floor',true); const f1=$('fl1'),f2=$('fl2');
+    [f1,f2].forEach(l=>{l.setAttribute('y1',y);l.setAttribute('y2',y);});
+    if(sc.id===2){
+      setHL(type('حدٌّ أدنى',t,C.s2_l1,16), type('1.20',t,C.s2_l2,10), {latinB:true,fullB:'1.20'});
+      const k=quint(prog(t,C.s2_line,0.5));           // drawn from the right
+      f1.setAttribute('x1',980-880*k>540?980-880*k:540); f1.setAttribute('x2',980);
+      f2.setAttribute('x1',Math.min(540,980-880*k)); f2.setAttribute('x2',540); f2.style.opacity=k>0.5?1:0;
+      f1.style.opacity=k>0?1:0; f1.setAttribute('transform',''); f2.setAttribute('transform','');
+      show('tag2',T>=C.s2_tag); const tg=$('tag2'); tg.style.top=(y+34)+'px'; tg.style.right='100px';
+      const kk=quint(prog(t,C.s2_tag,0.35)); tg.style.clipPath=`inset(0 0 0 ${(1-kk)*100}%)`;
+      tg.firstChild.textContent=type('EUR/CHF · منذ 2011',t,C.s2_tag+0.25,24);
+    } else {
+      setHL(type('صباح الخميس',t,C.s4_l1,18), type('بلا إنذار',t,C.s4_l2,14), {red:true,fullB:'بلا إنذار'});
+      f1.setAttribute('x1',540);f1.setAttribute('x2',980);f2.setAttribute('x1',100);f2.setAttribute('x2',540);
+      const k=quint(prog(t,C.s4_break,0.7));
+      f1.setAttribute('transform',`rotate(${10*k} 980 ${y}) translate(${8*k} ${50*k})`);
+      f2.setAttribute('transform',`rotate(${-7*k} 100 ${y}) translate(${-8*k} ${70*k})`);
+      f1.style.opacity=f2.style.opacity=1-0.6*k;
+    }
+  }
+  else if(sc.id===3){
+    setHL(type('قبل 3 أيام',t,C.s3_l1,16), type('الحد باقٍ',t,C.s3_l2,16), {fullB:'الحد باقٍ'});
+    show('clip',T>=C.s3_paper); const c=$('clip'); const k=quint(prog(t,C.s3_paper,0.55));
+    c.style.opacity=k; c.style.transform=`translateY(${(1-k)*60}px) rotate(-2deg)`;
+    c.querySelector('.mark').style.backgroundSize=`${quint(prog(t,C.s3_hl,0.55))*100}% 70%`;
+  }
+  else if(sc.id===5){
+    setHL(type('الفرنك قفز',t,C.s5_l1,16), type('≈30%',t,C.s5_l2,10), {latinB:true,fullB:'≈30%'});
+    show('chart',T>=C.s5_chart); const ch=$('chart'); ent(ch,t,C.s5_chart,40,0.5);
+    const Y=v=>60+(1.25-v)/(1.25-0.80)*480;          // value -> y inside card
+    const fy=Y(1.20), py=Y(1.00);
+    ['cfloor'].forEach(id=>{$(id).setAttribute('y1',fy);$(id).setAttribute('y2',fy)}); $('cfloorT').setAttribute('y',fy+10);
+    $('cpar').setAttribute('y1',py);$('cpar').setAttribute('y2',py);$('cparT').setAttribute('y',py+10);
+    // RTL time axis: price walks from the right along the floor, then plunges.
+    const pts=[[840,Y(1.212)],[760,Y(1.209)],[680,Y(1.214)],[600,Y(1.208)],[540,Y(1.211)],[520,Y(0.86)],[470,Y(0.95)],[420,Y(0.99)],[360,Y(1.03)],[290,Y(1.01)],[220,Y(1.04)],[150,Y(1.02)],[80,Y(1.03)]];
+    const pr = T<C.s5_drop ? 0.38*quint(prog(t,C.s5_chart+0.2,0.25)) : (T<C.s5_drop+0.4 ? 0.38+0.12*prog(t,C.s5_drop,0.4) : 0.5+0.5*quint(prog(t,C.s5_drop+0.4,1.4)));
+    const n=Math.max(1,Math.floor(pr*(pts.length-1)));
+    const fr=pr*(pts.length-1)-n; const P=pts.slice(0,n+1);
+    if(n<pts.length-1){const a=pts[n],b=pts[n+1];P.push([a[0]+(b[0]-a[0])*fr,a[1]+(b[1]-a[1])*fr]);}
+    $('cpath').setAttribute('d','M'+P.map(p=>p.join(',')).join(' L'));
+    const snap=quint(prog(t,C.s5_drop+0.2,0.4));       // floor gives way
+    $('cfloor').setAttribute('stroke-dasharray', snap>0?`${30-22*snap} ${8+20*snap}`:'none');
+    $('cfloor').style.opacity=1-0.6*snap; $('cfloorT').style.opacity=1-0.6*snap;
+    const pk=quint(prog(t,C.s5_parity,0.5)); $('cpar').style.opacity=pk; $('cparT').style.opacity=pk;
+  }
+  else if(sc.id===6){
+    setHL(type('وقف الخسارة',t,C.s6_l1,16), type('لم يُنفَّذ بسعره',t,C.s6_l2,18), {red:true,fullB:'لم يُنفَّذ بسعره'});
+  }
+  else if(sc.id===7){
+    setHL(type('حسابات',t,C.s7_l1,14), type('بالسالب',t,C.s7_l2,14), {red:true,fullB:'بالسالب'});
+    show('tag7',T>=C.s7_tag); const tg=$('tag7'); tg.style.top='870px'; tg.style.left='50%'; tg.style.marginLeft='-150px';
+    const kk=quint(prog(t,C.s7_tag,0.35)); tg.style.clipPath=`inset(0 0 0 ${(1-kk)*100}%)`;
+    tg.firstChild.textContent=type('وسيط واحد',t,C.s7_tag+0.25,16);
+    show('num',T>=C.s7_num); const v=Math.round(225*quint(prog(t,C.s7_num,0.9)));
+    $('num').textContent='$'+v+'M'; ent($('num'),t,C.s7_num,24,0.5);
+    show('sub7',T>=C.s7_num+0.6); const s=$('sub7'); s.style.top='1220px'; ent(s,t,C.s7_num+0.6,24,0.5);
+    s.textContent='أرصدة سالبة مستحقة على العملاء';
+  }
+  else if(sc.id===8){
+    if(T<C.s8_b1-0.25){ setHL(type('الحماية اليوم',t,C.s8_l1,18), type('قد تُرفع غداً',t,C.s8_l2,18), {fullB:'قد تُرفع غداً'}); }
+    else if(T<C.s8_b1){ setHL('الحماية اليوم','قد تُرفع غداً',{op:1-prog(t,C.s8_b1-0.25,0.25)}); }
+    else { setHL(type('رافعة أصغر',t,C.s8_b1,18), type('مخاطرة محسوبة',t,C.s8_b2,18), {fullB:'مخاطرة محسوبة'}); }
+    if(sc.e-T<0.45) $('hl').style.opacity=1-prog(t,sc.e-0.45,0.45);
+  }
+  else if(sc.id===9){
+    $('hl').style.opacity=0; show('end',true);
+    const e=$('end'); e.style.filter=T-sc.s<0.5?`blur(${12*(1-eio((T-sc.s)/0.5))}px)`:'none';
+    ent(e.querySelector('.date'),t,C.s9_date,24,0.5);
+    $('endttl').textContent=type('يوم الفرنك السويسري',t,C.s9_title,22);
+    ent($('endsrc'),t,C.s9_src,24,0.5); ent($('endrisk'),t,C.s9_risk,24,0.5);
+  }
+  drawFog(fogDensity(T),T);
+};
+
+window.ready = (async()=>{
+  const imgs=[1,2,3,4,5,6,7,8].map(i=>new Promise(res=>{const im=new Image();im.onload=()=>{ $('p'+i).style.backgroundImage=`url(img/0${i}.jpg)`; res(); };im.onerror=res;im.src=`img/0${i}.jpg`;}));
+  await Promise.all([document.fonts.load('700 40px Readex'),document.fonts.load('600 40px Readex'),document.fonts.load('600 30px Plex'),document.fonts.load('800 40px Mont'),...imgs]);
+  await document.fonts.ready;
+  return ['700 40px Readex','600 30px Plex','800 40px Mont'].map(f=>document.fonts.check(f));
+})();
+</script>
+</body>
+</html>
