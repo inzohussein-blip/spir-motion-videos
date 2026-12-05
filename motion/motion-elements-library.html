@@ -54,6 +54,8 @@ section{display:flex;flex-direction:column;gap:18px}
 .spec dd{margin:0}
 .tag{align-self:flex-start;font-size:12px;padding:1px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:600}
 .tag.fix{background:color-mix(in srgb,var(--money) 15%,transparent);color:var(--money)}
+.tag.void{background:rgba(226,74,74,.14);color:#E24A4A}
+.tag.mod{background:rgba(160,160,160,.16);color:#9a9a9a}
 .replay{position:absolute;inset-inline-start:10px;top:10px;font:inherit;font-size:12px;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:6px;padding:2px 10px;cursor:pointer}
 .replay:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 
@@ -388,30 +390,31 @@ tr:last-child td{border-bottom:0}
     </ol>
 
     <h3>عناصر المحرك السينمائي</h3>
+    <p class="note">تحديث 5 ديسمبر 2026: البطاقات بعلامة «ملغى» لا تُستخدم، والبطاقات بعلامة «معدّل» تُنفَّذ بمفردات الحركة الموحّدة في القاعدة الافتراضية (صعود 24px خلال 0.5ث، وارتداد ≤ 4% للشارات فقط).</p>
     <div class="grid">
       <article class="card"><div class="stage dk"><div class="kf"><div class="floor"></div><div class="hz"></div><i class="pt" style="left:20%;top:70%"></i><i class="pt" style="left:45%;top:80%;animation-delay:-1.2s"></i><i class="pt" style="left:70%;top:75%;animation-delay:-2.4s"></i><i class="pt" style="left:85%;top:85%;animation-delay:-.6s"></i></div></div>
-        <div class="body"><span class="tag">خلفية كل الفيديوهات</span><h3>أرضية منظور وجزيئات</h3><dl class="spec"><dt>الأرضية</dt><dd>شبكة بلون البراند تتحرك نحو الكاميرا، خط أفق مضيء عند y≈1180–1250</dd><dt>الجزيئات</dt><dd>120–140 نقطة بعمق، تصعد ببطء</dd><dt>اللون</dt><dd>توهج الخلفية يتغير حسب المزاج: أحمر للهبوط، ذهبي للتاريخ، لون البراند للحل</dd></dl></div></article>
+        <div class="body"><span class="tag void">ملغى · الخلفية ثابتة</span><h3>أرضية منظور وجزيئات</h3><dl class="spec"><dt>الأرضية</dt><dd>شبكة بلون البراند تتحرك نحو الكاميرا، خط أفق مضيء عند y≈1180–1250</dd><dt>الجزيئات</dt><dd>120–140 نقطة بعمق، تصعد ببطء</dd><dt>اللون</dt><dd>توهج الخلفية يتغير حسب المزاج: أحمر للهبوط، ذهبي للتاريخ، لون البراند للحل</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><svg class="medal" viewBox="0 0 150 150"><g class="r1"><circle cx="75" cy="75" r="70" fill="none" stroke="#D4AF37" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 7"/></g><g class="r2"><path d="M75,15 A60,60 0 0 1 127,105" fill="none" stroke="#F6DE8A" stroke-width="4" stroke-linecap="round"/></g><g class="coin"><circle cx="75" cy="75" r="44" fill="#7A5215"/><circle cx="75" cy="75" r="41" fill="#E9BE62"/><path d="M53,88 L49,62 L63,74 L75,54 L87,74 L101,62 L97,88Z" fill="#6E4A12"/></g></svg></div>
-        <div class="body"><span class="tag">العنصر المتكرر</span><h3>النواة / الميدالية داخل حلقات HUD</h3><dl class="spec"><dt>الحركة</dt><dd>حلقة متقطعة 14°/ث، قوس عكسي 40°/ث، دخول بدوران العملة</dd><dt>التنقل</dt><dd>تنتقل بين المشاهد: كبيرة عند الكشف، صغيرة خلف الـ CTA</dd><dt>استُخدمت</dt><dd>سداسي QFX، عملة السنت ¢، ميدالية التاج لـ 1R</dd></dl></div></article>
+        <div class="body"><span class="tag void">ملغى · لا حلقات دائمة الدوران</span><h3>النواة / الميدالية داخل حلقات HUD</h3><dl class="spec"><dt>الحركة</dt><dd>حلقة متقطعة 14°/ث، قوس عكسي 40°/ث، دخول بدوران العملة</dd><dt>التنقل</dt><dd>تنتقل بين المشاهد: كبيرة عند الكشف، صغيرة خلف الـ CTA</dd><dt>استُخدمت</dt><dd>سداسي QFX، عملة السنت ¢، ميدالية التاج لـ 1R</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div class="kf"><div class="sweep"></div></div><div class="wr" style="position:relative">مشهد ← مشهد</div></div>
-        <div class="body"><span class="tag">الانتقال</span><h3>شعاع الضوء المائل</h3><dl class="spec"><dt>المدة</dt><dd>من 0.3ث قبل القطع إلى 0.25ث بعده، ميلان ‎-0.35 راديان</dd><dt>مع</dt><dd>وميض خفيف ≤ 0.3 وتكبير 3.5–4% للمشهد الخارج</dd><dt>الصوت</dt><dd>بدون «ووش» (طلب حسين)</dd></dl></div></article>
+        <div class="body"><span class="tag void">ملغى · لا أشعة ولا وميض</span><h3>شعاع الضوء المائل</h3><dl class="spec"><dt>المدة</dt><dd>من 0.3ث قبل القطع إلى 0.25ث بعده، ميلان ‎-0.35 راديان</dd><dt>مع</dt><dd>وميض خفيف ≤ 0.3 وتكبير 3.5–4% للمشهد الخارج</dd><dt>الصوت</dt><dd>بدون «ووش» (طلب حسين)</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div class="wr"><i>الذهب</i> <i class="gold-t">يهبط..</i><br><i style="font-size:22px">شو عم</i> <i style="font-size:22px">يصير؟</i></div></div>
-        <div class="body"><span class="tag">طباعة</span><h3>ظهور كلمة كلمة</h3><dl class="spec"><dt>الحركة</dt><dd>صعود 55px + إزالة blur 8px، فاصل 0.11ث بين الكلمات</dd><dt>السطر الثاني</dt><dd>تدرّج البراند (ذهبي، تركوازي→ليموني، أزرق)</dd><dt>الخط</dt><dd>عناوين 700–800، ‎≥ 90px</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · صعود 28px بلا blur</span><h3>ظهور كلمة كلمة</h3><dl class="spec"><dt>الحركة</dt><dd>صعود 55px + إزالة blur 8px، فاصل 0.11ث بين الكلمات</dd><dt>السطر الثاني</dt><dd>تدرّج البراند (ذهبي، تركوازي→ليموني، أزرق)</dd><dt>الخط</dt><dd>عناوين 700–800، ‎≥ 90px</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div class="scA scr">QF#X 7R@D1NG</div><div class="scB scr">QFX TRADING BOT</div></div>
         <div class="body"><span class="tag">كشف الاسم</span><h3>فك التشفير (Scramble)</h3><dl class="spec"><dt>المدة</dt><dd>1ث، الحروف تستقر من اليسار لليمين</dd><dt>بعده</dt><dd>توهج 0.3ث ثم يهدأ</dd><dt>يصلح لـ</dt><dd>أسماء منتجات لاتينية فقط (TRADING BOT، CENT ACCOUNT)</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div class="gl"><div class="shn"></div><svg width="40" height="40" viewBox="0 0 40 40"><path d="M20,4 L33,9 L33,20 C33,29 26,34 20,37 C14,34 7,29 7,20 L7,9Z" fill="none" stroke="#D4AF37" stroke-width="3"/></svg><div><b>أموالك مفصولة</b><small>عن أموال الشركة</small></div></div></div>
-        <div class="body"><span class="tag">بطاقات</span><h3>بطاقة زجاجية بلمعة</h3><dl class="spec"><dt>الدخول</dt><dd>rotateX 55° → 0 مع صعود 80px خلال 0.7ث</dd><dt>اللمعة</dt><dd>تمر بعد 0.5ث من الدخول خلال 0.9ث</dd><dt>الحد</dt><dd>3 بطاقات في المشهد، نص 54–58px</dd></dl></div></article>
+        <div class="body"><span class="tag mod">الدخول المائل في البطاقات الزجاجية فقط</span><h3>بطاقة زجاجية بلمعة</h3><dl class="spec"><dt>الدخول</dt><dd>rotateX 55° → 0 مع صعود 80px خلال 0.7ث</dd><dt>اللمعة</dt><dd>تمر بعد 0.5ث من الدخول خلال 0.9ث</dd><dt>الحد</dt><dd>3 بطاقات في المشهد، نص 54–58px</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div class="term3"><div class="tb2"><i></i><i></i><i></i>MetaTrader 4 · Cent</div><svg viewBox="0 0 210 116" width="210" height="116"><g stroke-width="2"><line x1="30" y1="50" x2="30" y2="90" stroke="#D4AF37"/><rect x="26" y="58" width="8" height="24" fill="#D4AF37"/><line x1="50" y1="40" x2="50" y2="80" stroke="#8A8A8A"/><rect x="46" y="48" width="8" height="20" fill="#8A8A8A"/><line x1="70" y1="30" x2="70" y2="70" stroke="#D4AF37"/><rect x="66" y="36" width="8" height="26" fill="#D4AF37"/><line x1="90" y1="24" x2="90" y2="60" stroke="#D4AF37"/><rect x="86" y="30" width="8" height="20" fill="#D4AF37"/></g><text x="196" y="106" text-anchor="end" font-family="JetBrains Mono" font-size="11" fill="#F2D58A">0.01 lot</text></svg></div></div>
-        <div class="body"><span class="tag">منصات</span><h3>نافذة منصة بمنظور 3D</h3><dl class="spec"><dt>الدخول</dt><dd>rotateY 60° → 22° مع انزلاق جانبي</dd><dt>داخلها</dt><dd>شموع تُرسم بالتتابع + شارة (EA ON / 0.01 lot)</dd><dt>تنبيه</dt><dd>لا أسعار حقيقية على الشاشة</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · تدخل مسطّحة بصعود 40px</span><h3>نافذة منصة بمنظور 3D</h3><dl class="spec"><dt>الدخول</dt><dd>rotateY 60° → 22° مع انزلاق جانبي</dd><dt>داخلها</dt><dd>شموع تُرسم بالتتابع + شارة (EA ON / 0.01 lot)</dd><dt>تنبيه</dt><dd>لا أسعار حقيقية على الشاشة</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><svg class="gauge" viewBox="0 0 200 120"><path d="M20,100 A80,80 0 0 1 180,100" fill="none" stroke="#1E1E1E" stroke-width="14" stroke-linecap="round"/><path d="M20,100 A80,80 0 0 1 180,100" fill="none" stroke="#D4AF37" stroke-width="14" stroke-linecap="round"/><line x1="43" y1="44" x2="34" y2="35" stroke="#F2D58A" stroke-width="4"/><line x1="24" y1="84" x2="12" y2="82" stroke="#C9C9C9" stroke-width="4"/><g class="nd"><path d="M97,100 L100,34 L103,100Z" fill="#fff"/></g><circle cx="100" cy="100" r="9" fill="#D4AF37"/></svg></div>
-        <div class="body"><span class="tag">أرقام</span><h3>عدّاد نصف دائري</h3><dl class="spec"><dt>الحركة</dt><dd>القوس يُرسم 1ث، الإبرة تقفز مع overshoot ثم تتأرجح</dd><dt>العلامات</dt><dd>تظهر مع نطقها (Margin Call / Stop Out)</dd><dt>استُخدم</dt><dd>قواعد الهامش في «ليش OneRoyal»</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · ارتداد ≤ 4% بلا تأرجح</span><h3>عدّاد نصف دائري</h3><dl class="spec"><dt>الحركة</dt><dd>القوس يُرسم 1ث، الإبرة تقفز مع overshoot ثم تتأرجح</dd><dt>العلامات</dt><dd>تظهر مع نطقها (Margin Call / Stop Out)</dd><dt>استُخدم</dt><dd>قواعد الهامش في «ليش OneRoyal»</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div style="text-align:center"><div class="yr gold-t">2006 → 2026</div><div class="tl2"><i></i></div></div></div>
         <div class="body"><span class="tag">تاريخ</span><h3>عدّاد سنوات وخط زمني</h3><dl class="spec"><dt>الحركة</dt><dd>الرقم يعدّ والخط يُضاء من اليمين لليسار (اتجاه القراءة)</dd><dt>الختام</dt><dd>سطر واحد كبير: «20 سنة في الأسواق»</dd></dl></div></article>
@@ -420,7 +423,7 @@ tr:last-child td{border-bottom:0}
         <div class="body"><span class="tag">بيانات</span><h3>شارت يُرسم + شارة نسبة</h3><dl class="spec"><dt>الشارت</dt><dd>خط متوهج مع مساحة متدرجة تحته، يُرسم 3ث</dd><dt>الشارة</dt><dd>حمراء بتدرج، تقفز لحظة نطق الرقم</dd><dt>قاعدة</dt><dd>«حوالي» + مصدر مفتوح، و«رسم توضيحي» إن كان المسار تقريبياً</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div class="kf"><div class="sl" style="left:18%;top:30%;--r:-6deg">SELL</div><div class="sl" style="left:42%;top:42%;--r:4deg;animation-delay:.2s">SELL</div><div class="sl" style="left:66%;top:28%;--r:-3deg;animation-delay:.4s">SELL</div><div class="sl" style="left:30%;top:62%;--r:7deg;animation-delay:.6s">SELL</div><div class="sl" style="left:58%;top:64%;--r:-5deg;animation-delay:.8s">SELL</div></div></div>
-        <div class="body"><span class="tag fix">ضغط بيعي</span><h3>أوامر تتساقط</h3><dl class="spec"><dt>الحركة</dt><dd>9 بطاقات SELL تسقط بـ overshoot كل 0.22ث، ثم تنزل كلها ببطء</dd><dt>يصلح لـ</dt><dd>جني الأرباح، البيع السريع، الذعر</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · تدخل بالحركة الموحّدة</span><h3>أوامر تتساقط</h3><dl class="spec"><dt>الحركة</dt><dd>9 بطاقات SELL تسقط بـ overshoot كل 0.22ث، ثم تنزل كلها ببطء</dd><dt>يصلح لـ</dt><dd>جني الأرباح، البيع السريع، الذعر</dd></dl></div></article>
 
       <article class="card"><div class="stage dk"><div class="scs"><div>استمرار الهبوط</div><div>استقرار ضمن نطاق</div><div>عودة الصعود</div></div></div>
         <div class="body"><span class="tag">سيناريوهات</span><h3>بطاقات تُضاء بالتتابع</h3><dl class="spec"><dt>الحركة</dt><dd>كل بطاقة تدخل وتُضاء بحدّ ملوّن لحظة ذكرها، وتنطفئ عند التالية</dd><dt>الألوان</dt><dd>أحمر / لون البراند / أخضر</dd></dl></div></article>
@@ -435,19 +438,19 @@ tr:last-child td{border-bottom:0}
         <div class="body"><span class="tag">ترجمة</span><h3>كابشن كلمة كلمة</h3><dl class="spec"><dt>المكان</dt><dd>top 1452px، فوق منطقة الأمان السفلية</dd><dt>التوقيت</dt><dd>الكلمات موزعة بالتناسب داخل كل مقطع بين وقفتين، الحالية بلون البراند والمنطوقة بيضاء</dd></dl></div></article>
 
       <article class="card"><div class="stage dk3"><div class="lotb"><i style="height:16px;background:#16E9D7"></i><i style="height:32px;background:#F5B23D;animation-delay:.3s"></i><i style="height:70px;background:#FF7A55;animation-delay:.6s"></i><i style="height:118px;background:#FF4D5E;animation-delay:.9s"></i></div></div>
-        <div class="body"><span class="tag fix">مخاطر</span><h3>أحجام لوت تتصاعد</h3><dl class="spec"><dt>الحركة</dt><dd>أعمدة 0.10→1.00 تقفز مع overshoot لحظة نطقها، واللون من التركواز إلى الأحمر</dd><dt>العكس</dt><dd>أعمدة متساوية 1% تحت خط حد ثابت = الحل</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · ارتداد ≤ 4%</span><h3>أحجام لوت تتصاعد</h3><dl class="spec"><dt>الحركة</dt><dd>أعمدة 0.10→1.00 تقفز مع overshoot لحظة نطقها، واللون من التركواز إلى الأحمر</dd><dt>العكس</dt><dd>أعمدة متساوية 1% تحت خط حد ثابت = الحل</dd></dl></div></article>
 
       <article class="card"><div class="stage dk3"><div class="calc"><div>رأس المال<b>$5,000</b></div><div>المخاطرة<b>1% = $50</b></div><div>وقف الخسارة<b>25</b></div><div class="rs">حجم الصفقة<b>0.20 lot</b></div></div></div>
         <div class="body"><span class="tag">تعليم</span><h3>بطاقة حاسبة زجاجية</h3><dl class="spec"><dt>الحركة</dt><dd>الصفوف تصعد بالتتابع، النتيجة تقفز ويعدّ الرقم 0→0.20</dd><dt>قاعدة</dt><dd>حساب صحيح + «مثال توضيحي» مع الزوج وقيمة النقطة</dd></dl></div></article>
 
       <article class="card"><div class="stage dk3"><svg viewBox="0 0 260 120" width="260" height="120"><line x1="10" y1="80" x2="250" y2="80" stroke="#BBD8FF" stroke-opacity=".3" stroke-dasharray="4 5"/><path d="M250,80 L220,70 L190,62 L160,50 L130,44 L100,34 L70,26 L50,24 L30,112" fill="none" stroke="#FF4D5E" stroke-width="4" stroke-linejoin="round"/><path d="M250,80 L220,70 L190,62 L160,50 L130,44 L100,34 L70,26 L50,24" fill="none" stroke="#16E9D7" stroke-width="4" stroke-linejoin="round"/></svg></div>
-        <div class="body"><span class="tag fix">مخاطر</span><h3>منحنى أيام يمحوه هبوط واحد</h3><dl class="spec"><dt>الحركة</dt><dd>صعود هادئ على أيام الأسبوع (RTL)، ثم هبوط حاد لحظة «تمسح» مع اهتزاز ووهج أحمر</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · بلا اهتزاز</span><h3>منحنى أيام يمحوه هبوط واحد</h3><dl class="spec"><dt>الحركة</dt><dd>صعود هادئ على أيام الأسبوع (RTL)، ثم هبوط حاد لحظة «تمسح» مع اهتزاز ووهج أحمر</dd></dl></div></article>
 
       <article class="card"><div class="stage dk2"><div class="tower"><i>وضوح</i><i>التزام</i><i>متابعة</i><i>ثقة</i></div></div>
-        <div class="body"><span class="tag">ثقة</span><h3>برج كتل زجاجية</h3><dl class="spec"><dt>الحركة</dt><dd>كل كتلة تسقط بـ overshoot كل 0.24ث، والقمة تتوهج بلون البراند</dd><dt>يقابله</dt><dd>لوحان يتلاقيان ثم يتشققان = شراكة تنتهي بسرعة</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · ارتداد ≤ 4%</span><h3>برج كتل زجاجية</h3><dl class="spec"><dt>الحركة</dt><dd>كل كتلة تسقط بـ overshoot كل 0.24ث، والقمة تتوهج بلون البراند</dd><dt>يقابله</dt><dd>لوحان يتلاقيان ثم يتشققان = شراكة تنتهي بسرعة</dd></dl></div></article>
 
       <article class="card"><div class="stage dk2"><div class="toastd"><i></i>رسالة جديدة: نرتّب التفاصيل؟</div></div>
-        <div class="body"><span class="tag">CTA</span><h3>نقرة مؤشر + إشعار</h3><dl class="spec"><dt>الحركة</dt><dd>مؤشر ينزلق إلى زر التواصل، ضغطة وموجة، ثم إشعار ينزل بـ overshoot مع رنة خفيفة</dd><dt>يصلح لـ</dt><dd>تيليغرام، الرسائل، «تواصل معنا»</dd></dl></div></article>
+        <div class="body"><span class="tag mod">معدّل · ارتداد ≤ 4%</span><h3>نقرة مؤشر + إشعار</h3><dl class="spec"><dt>الحركة</dt><dd>مؤشر ينزلق إلى زر التواصل، ضغطة وموجة، ثم إشعار ينزل بـ overshoot مع رنة خفيفة</dd><dt>يصلح لـ</dt><dd>تيليغرام، الرسائل، «تواصل معنا»</dd></dl></div></article>
     </div>
 
     <h3>هويات البراندات في المحرك</h3>
@@ -523,6 +526,22 @@ tr:last-child td{border-bottom:0}
         <tr><td>الدخول</td><td>صعود 24px + ظهور خلال 0.5ث بمنحنى quint-out، وفاصل 0.08ث بين الكلمات</td></tr>
         <tr><td>الخروج</td><td>تلاشٍ مع صعود 20px في 0.25ث، بلا zoom أو blur أو وميض</td></tr>
         <tr><td>الحركة الداخلية</td><td>مرتبطة بالكلمة المنطوقة فقط: إشعار، صف يضيء، عداد، عمود، خط، ✓</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <h2>أسلوب القصة التحريرية · مرجع ديسمبر 2026</h2>
+    <p class="note">استثناء معتمد من القاعدة الافتراضية للقصص والتوعية. التفاصيل في <span class="mono">motion/style-editorial-story.md</span>.</p>
+    <p class="muted">كل جملة تعيش في لوحة فوتوغرافية تحريرية واحدة، مع بطل واحد مستمر واستعارات مادية (قناع = صوت مقلَّد، طائرة من ورقة نقدية = تحويل للخارج). النص سطران في الثلث العلوي: تمهيد أبيض ثم كلمة مفتاحية كبيرة بلون الإبراز.</p>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>البند</th><th>القاعدة</th></tr></thead>
+      <tbody>
+        <tr><td>الكاميرا</td><td>push-in 3–6% على الصورة، وتغيير بؤرة blur 12px ↔ حادّة في 0.4–0.5ث. لا اهتزاز ولا إمالة ولا وميض</td></tr>
+        <tr><td>الانتقال</td><td>ضباب يملأ الكادر 0.4ث وينقشع 0.5ث (3 مرات كحد أقصى)، أو قطع مباشر، أو خروج بالـ blur</td></tr>
+        <tr><td>النص</td><td>حرفاً حرفاً، والكلمة المفتاحية أكبر 1.6× بلون إبراز البراند. الأحمر للتهديد والأخضر للمال المسترد</td></tr>
+        <tr><td>البطاقات</td><td>مستطيل بلون الإبراز بنص أسود يُفرد ثم يُكتب، ومظلّل على عناوين الجرائد</td></tr>
+        <tr><td>الأشخاص</td><td>شخصيات مجهولة فقط. لا وجه يشبه شخصاً حقيقياً، وكل اسم أو رقم بمصدر</td></tr>
+        <tr><td>الصور</td><td>9:16 بدقة ≥ 1242×2208، بلا نص عربي داخلها، والعناصر المتحركة منفصلة بخلفية شفافة</td></tr>
       </tbody>
     </table></div>
   </section>
