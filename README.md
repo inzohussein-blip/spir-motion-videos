@@ -30,6 +30,8 @@
 | identities/qfx-group.md | QFX GROUP | أسود `#07090C` + ذهبي `#D4AF37`، تدرج ذهبي للكلمة المفتاحية |
 
 ## الفيديوهات
+كل فيديو له غلاف بهوك في `videos/covers/<name>.jpg` (ومعاينة قص 4:5 في `<name>-grid.jpg`)، مدمج في الـ mp4 كصورة مصغّرة. الأداة `tools/cover/make_cover.js` والقواعد في `.claude/skills/video-cover/SKILL.md`.
+
 | الملف | الفيديو |
 | --- | --- |
 | gold-vfx-captions.mp4 | الذهب يهبط · VFX · صوت + ترجمة |

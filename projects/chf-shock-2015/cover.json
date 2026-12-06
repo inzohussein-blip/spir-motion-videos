@@ -1,0 +1,26 @@
+{
+  "name": "chf-shock-2015-editorial",
+  "video": "videos/chf-shock-2015-editorial.mp4",
+  "image": "img/04.jpg",
+  "fonts": [
+    {
+      "family": "Readex",
+      "url": "fonts/ReadexPro-VF.ttf",
+      "weight": "160 700"
+    },
+    {
+      "family": "Mont",
+      "url": "fonts/montserrat-latin-800-normal.woff2",
+      "weight": 800
+    }
+  ],
+  "font": "Readex",
+  "tag": "15.01.2015 · الفرنك السويسري",
+  "tagColor": "#000",
+  "line1": "وقف الخسارة",
+  "line2": "ما أنقذهم",
+  "size1": 104,
+  "size2": 176,
+  "accent": "#DAD000",
+  "hookPosition": "top"
+}

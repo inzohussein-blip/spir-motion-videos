@@ -1,0 +1,37 @@
+{
+  "name": "chf-shock-2015-qfx",
+  "video": "videos/chf-shock-2015-qfx.mp4",
+  "image": "../chf-shock-2015/img/04.jpg",
+  "fonts": [
+    {
+      "family": "Plex",
+      "url": "fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2",
+      "weight": 700,
+      "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E"
+    },
+    {
+      "family": "Plex",
+      "url": "fonts/ibm-plex-sans-arabic-latin-700-normal.woff2",
+      "weight": 700,
+      "range": "U+0000-00FF,U+2000-206F"
+    },
+    {
+      "family": "Mont",
+      "url": "fonts/montserrat-latin-800-normal.woff2",
+      "weight": 800
+    }
+  ],
+  "font": "Plex",
+  "brand": "QFX GROUP",
+  "brandFont": "Mont",
+  "tag": "15.01.2015 · الفرنك السويسري",
+  "tagBg": "linear-gradient(90deg,#F6DE8A,#D4AF37)",
+  "tagColor": "#07090C",
+  "line1": "وقف الخسارة",
+  "line2": "ما أنقذهم",
+  "size1": 104,
+  "size2": 176,
+  "accent": "#D4AF37",
+  "accentGradient": "linear-gradient(180deg,#F6DE8A 10%,#D4AF37 90%)",
+  "hookPosition": "top"
+}
