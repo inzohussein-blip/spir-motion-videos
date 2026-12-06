@@ -1,0 +1,22 @@
+{
+  "name": "vt-weekly-challenge",
+  "video": "videos/vt-weekly-challenge.mp4",
+  "image": "img/cover-plate.jpg",
+  "fonts": [
+    {"family": "Plex", "url": "fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2", "weight": 700, "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"},
+    {"family": "Plex", "url": "fonts/ibm-plex-sans-arabic-latin-700-normal.woff2", "weight": 700, "range": "U+0000-00FF,U+2000-206F"},
+    {"family": "Mont", "url": "fonts/montserrat-latin-800-normal.woff2", "weight": 800}
+  ],
+  "font": "Plex",
+  "brand": "VT Markets",
+  "brandFont": "Mont",
+  "tag": "تحدي أسبوع واحد فقط",
+  "tagBg": "#0A36C7",
+  "tagColor": "#FFFFFF",
+  "line1": "تحدي VT الأسبوعي",
+  "line2": "لحد $250",
+  "size1": 100,
+  "size2": 190,
+  "accent": "#6E95FF",
+  "hookPosition": "top"
+}

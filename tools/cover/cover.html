@@ -50,7 +50,9 @@ window.build = async function(){
   // hook
   $('hook').style.top = side==='top' ? '400px' : 'auto';
   $('hook').style.bottom = side==='top' ? 'auto' : '330px';
-  $('l1').textContent=c.line1||''; $('l2').textContent=c.line2||'';
+  // Latin/number runs (e.g. $250, VT, 15.01.2015) are isolated LTR so RTL lines don't reorder them
+  const bidi=x=>(x||'').replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m])).replace(/[A-Za-z0-9$%][A-Za-z0-9$%.,:]*/g,m=>`<bdi dir="ltr">${m}</bdi>`);
+  $('l1').innerHTML=bidi(c.line1); $('l2').innerHTML=bidi(c.line2);
   $('l1').style.fontSize=(c.size1||96)+'px';
   const l2=$('l2'); l2.style.fontSize=(c.size2||170)+'px';
   if(c.accentGradient){ l2.style.color='transparent'; l2.style.background=c.accentGradient; l2.style.webkitBackgroundClip='text'; l2.style.backgroundClip='text'; }
@@ -61,7 +63,7 @@ window.build = async function(){
   let s1=c.size1||96; $('l1').style.whiteSpace='nowrap';
   while($('l1').scrollWidth>920 && s1>56){ s1-=4; $('l1').style.fontSize=s1+'px'; }
   const tag=$('tag');
-  if(c.tag){ tag.textContent=c.tag; tag.style.background=c.tagBg||c.accent; tag.style.color=c.tagColor||'#000'; tag.style.fontFamily=c.tagFont||c.font; } else tag.style.display='none';
+  if(c.tag){ tag.innerHTML=bidi(c.tag); tag.style.background=c.tagBg||c.accent; tag.style.color=c.tagColor||'#000'; tag.style.fontFamily=c.tagFont||c.font; } else tag.style.display='none';
   // brand bug
   if(c.brand){ $('bug').querySelector('span').textContent=c.brand; $('bug').querySelector('i').style.background=c.accent; $('bug').style.fontFamily=c.brandFont||c.font; }
   else $('bug').style.display='none';

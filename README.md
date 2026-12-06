@@ -28,6 +28,7 @@
 | identities/apc-prime.md | APC PRIME | فاتح: أبيض + أخضر `#4CAF00`، عنصر 3D على قاعدة |
 | identities/startrader-v3.md | STARTRADER v3 | كحلي + تركواز `#16E9D7`، سطر أبيض + سطر تركواز |
 | identities/qfx-group.md | QFX GROUP | أسود `#07090C` + ذهبي `#D4AF37`، تدرج ذهبي للكلمة المفتاحية |
+| identities/vt-markets.md | VT Markets | كحلي `#040A1C` + أزرق `#0A36C7` (من CSS الموقع، بانتظار التأكيد) |
 
 ## الفيديوهات
 كل فيديو له غلاف بهوك في `videos/covers/<name>.jpg` (ومعاينة قص 4:5 في `<name>-grid.jpg`)، مدمج في الـ mp4 كصورة مصغّرة. الأداة `tools/cover/make_cover.js` والقواعد في `.claude/skills/video-cover/SKILL.md`.
@@ -47,3 +48,4 @@
 | apc-prime-accounts.mp4 | حسابات APC Prime · بطاقات زجاجية · موسيقى فقط |
 | chf-shock-2015-editorial.mp4 | يوم الفرنك السويسري 2015 · قصة تحريرية · بلا براند (تجربة أسلوب) · صوت عراقي |
 | chf-shock-2015-qfx.mp4 | يوم الفرنك السويسري 2015 · قصة تحريرية · هوية QFX GROUP · صوت عراقي |
+| vt-weekly-challenge.mp4 | تحدي VT الأسبوعي · VT Markets · خلفية ثابتة · صوت عراقي + ترجمة |

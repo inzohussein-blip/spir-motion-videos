@@ -37,7 +37,7 @@ const fs = require('fs'), path = require('path'), { execFileSync } = require('ch
   // embed as mp4 thumbnail
   if (cfg.video) {
     const vid = path.resolve(root, cfg.video), tmp = vid.replace(/\.mp4$/, '.tmp.mp4');
-    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', vid, '-i', out, '-map', '0', '-map', '1', '-c', 'copy',
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', vid, '-i', out, '-map', '0:V:0', '-map', '0:a:0', '-map', '1', '-c', 'copy', // 0:V skips old covers, so re-runs replace instead of stacking
       '-disposition:v:1', 'attached_pic', '-movflags', '+faststart', tmp]);
     fs.renameSync(tmp, vid);
   }
