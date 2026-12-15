@@ -1,0 +1,18 @@
+{
+ "vo_offset": 0.5, "duration": 24.0, "fps": 30,
+ "note": "VO-relative seconds from ElevenLabs word alignment; scene adds vo_offset.",
+ "scenes": [
+  {"id":1,"start":0.0,"end":4.05},
+  {"id":2,"start":4.05,"end":8.5},
+  {"id":3,"start":8.5,"end":10.85},
+  {"id":4,"start":10.85,"end":17.85},
+  {"id":5,"start":17.85,"end":23.5}
+ ],
+ "cues": {
+  "s1_w1":0.133, "s1_w2":0.72, "s1_w3":1.4, "s1_w4":2.0, "s1_key":3.12, "s1_end":3.92,
+  "s2_t":4.1, "s2_a":4.336, "s2_ax":5.0, "s2_b":5.44, "s2_bx":6.4, "s2_c":7.04, "s2_cx":7.9, "s2_end":8.32,
+  "s3_panel":8.613, "s3_shrink":9.35, "s3_logo":9.68, "s3_punch":10.24, "s3_end":10.68,
+  "s4_mt5":11.0, "s4_mt5b":11.28, "s4_acc":13.04, "s4_std":14.16, "s4_pro":14.88, "s4_ext":15.36, "s4_pick":16.16, "s4_hi":17.04,
+  "s5_wipe":17.85, "s5_logo":18.1, "s5_cta":18.96, "s5_url":19.28, "s5_warn":20.5
+ }
+}

@@ -61,6 +61,7 @@ node tools/cover/make_cover.js projects/<slug>/cover.json
 | `tag` / `tagBg` / `tagColor` / `tagFont` | كبسولة السياق |
 | `brand` / `brandFont` | علامة البراند (احذفها للفيديو بلا براند) |
 | `hookPosition` | `top` (افتراضي) أو `bottom` |
+| `theme` / `color1` | `light` للهويات الفاتحة (ظل أبيض ونص داكن)، و`color1` لون السطر الأول |
 | `showGuide` | يرسم نطاق 4:5 للمراجعة فقط |
 
 ## 5. البوابة (الأداة تفشل بـ exit 1 إن خُرقت)

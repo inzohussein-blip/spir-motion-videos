@@ -1,0 +1,21 @@
+{
+  "name": "apc-why-prime",
+  "video": "videos/apc-why-prime.mp4",
+  "image": "img/cover-plate.jpg",
+  "theme": "light",
+  "fonts": [
+    {"family": "Cairo", "url": "fonts/cairo-arabic-800-normal.woff2", "weight": 700, "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"},
+    {"family": "Cairo", "url": "fonts/cairo-latin-800-normal.woff2", "weight": 700, "range": "U+0000-00FF,U+2000-206F"},
+    {"family": "Mont", "url": "fonts/montserrat-latin-800-normal.woff2", "weight": 800}
+  ],
+  "font": "Cairo",
+  "brand": "APC PRIME",
+  "brandFont": "Mont",
+  "line1": "تضيع في التعقيد؟",
+  "line2": "الحل أوضح",
+  "size1": 104,
+  "size2": 180,
+  "color1": "#111111",
+  "accent": "#2E7D00",
+  "hookPosition": "top"
+}

@@ -43,10 +43,17 @@ window.build = async function(){
   $('bg').style.backgroundPosition=c.imagePosition||'center';
   $('bg').style.transform=`translateY(${c.imageShiftY||0}px) scale(${c.imageScale||1.0})`;
   $('bg').style.filter=c.imageFilter||'none';
-  const side=c.hookPosition||'top';
+  const side=c.hookPosition||'top', light=c.theme==='light'; // light: for light identities (e.g. APC PRIME)
+  const sh=light?'255,255,255':'0,0,0';
   $('shade').style.background = side==='top'
-    ? 'linear-gradient(rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 30%,rgba(0,0,0,0) 55%)'
-    : 'linear-gradient(rgba(0,0,0,0) 45%,rgba(0,0,0,.5) 70%,rgba(0,0,0,.78) 100%)';
+    ? `linear-gradient(rgba(${sh},.72) 0%,rgba(${sh},.45) 30%,rgba(${sh},0) 55%)`
+    : `linear-gradient(rgba(${sh},0) 45%,rgba(${sh},.5) 70%,rgba(${sh},.78) 100%)`;
+  if(light){
+    $('vig').style.background='radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(40,50,40,.12) 100%)';
+    $('grain').style.opacity='.04';
+    $('l1').style.color=c.color1||'#111'; $('bug').style.color=c.color1||'#111';
+    for(const id of ['l1','l2','tag','bug']) $(id).style.filter='drop-shadow(0 6px 20px rgba(255,255,255,.9))';
+  } else if(c.color1) $('l1').style.color=c.color1;
   // hook
   $('hook').style.top = side==='top' ? '400px' : 'auto';
   $('hook').style.bottom = side==='top' ? 'auto' : '330px';
