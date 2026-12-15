@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 ffmpeg -v error -y \
   -i audio/vo.mp3 -i audio/music.wav -i audio/sfx.wav \
   -filter_complex "\
-[0:a]aresample=44100,adelay=500|500,apad,atrim=0:24,asplit=2[vo][key];\
+[0:a]aresample=44100,adelay=500|500,apad,atrim=0:32,asplit=2[vo][key];\
 [1:a]volume=0.5[mu];\
 [mu][key]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[duck];\
 [2:a]volume=0.8[fx];\

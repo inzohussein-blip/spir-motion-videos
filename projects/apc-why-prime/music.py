@@ -68,16 +68,23 @@ def tick(at, amp=0.05):
     t = tt(0.02); place(sfx, hp(rng.standard_normal(len(t)), 3000) * np.exp(-t*300) * amp, at)
 def stamp(at):
     t = tt(0.25); place(sfx, (np.sin(2*np.pi*110*t)*0.5 + lp(rng.standard_normal(len(t)), 900)*0.4) * np.exp(-t*22) * 0.35, at)
-for k in ("s1_w1",): paper(v(k))
-for j, at in enumerate([0.35, 0.7, 1.05, 2.55, 2.75]): pop(at + OFF, 700 + j*60, 0.07)
+paper(C["s1_w"][0] + OFF)
+for j, at in enumerate(C["s1_screens"]): pop(at + OFF, 700 + j*60, 0.07)
+for j in range(6): tick(v("s1_nums") + j*0.09, 0.04)
 t = tt(0.45); place(sfx, bp(rng.standard_normal(len(t)), 2500, 7000) * np.minimum(1, t/0.03) * np.exp(-t*6) * 0.06, v("s1_key"))  # highlighter
 for k in ("s2_a", "s2_b", "s2_c"): paper(v(k) - 0.1)
 for k in ("s2_ax", "s2_bx", "s2_cx"): stamp(v(k))
+for j in range(3):                                       # strings snap
+    t = tt(0.06); place(sfx, hp(rng.standard_normal(len(t)), 2500) * np.exp(-t*120) * 0.12, v("s2_cut") + j*0.08)
 pop(v("s3_panel"), 520, 0.14)
-t = tt(1.2); place(sfx, np.sin(2*np.pi*42*t) * np.exp(-t*3.5) * 0.5 + lp(rng.standard_normal(len(t)), 400) * np.exp(-t*8) * 0.15, v("s3_punch"))  # soft impact
-for j in range(14): tick(v("s4_mt5") + 0.4 + j*0.11, 0.035)
+t = tt(1.2); place(sfx, np.sin(2*np.pi*42*t) * np.exp(-t*3.5) * 0.5 + lp(rng.standard_normal(len(t)), 400) * np.exp(-t*8) * 0.15, v("s3_prime"))  # soft impact
+for j in range(14): tick(C["s4_h"][0] + OFF + 0.45 + j*0.1, 0.035)
+pop(v("s4_pc"), 640, 0.08)
+t = tt(0.9); place(sfx, lp(rng.standard_normal(len(t)), 600) * np.sin(np.pi*np.minimum(1, t/0.9)) * 0.05, v("s4_push") - 0.1)  # push: soft air, no whoosh
+t = tt(0.05); place(sfx, (hp(rng.standard_normal(len(t)), 1500)*0.6 + np.sin(2*np.pi*1800*t)) * np.exp(-t*140) * 0.16, v("s4_exec"))  # click
+pop(v("s4_toast"), 1320, 0.1); pop(v("s4_toast") + 0.09, 1760, 0.08)                                                # confirm chime
 for k in ("s4_acc", "s4_std", "s4_pro", "s4_ext"): pop(v(k), 1000, 0.09)
-t = tt(1.0); place(sfx, bp(rng.standard_normal(len(t)), 500, 3000) * (t/1.0)**2 * 0.05 + np.sin(2*np.pi*(300+500*t)*t) * (t/1.0)**2 * 0.03, v("s5_wipe") - 1.0)  # riser
+t = tt(0.9); place(sfx, lp(rng.standard_normal(len(t)), 600) * np.sin(np.pi*np.minimum(1, t/0.9)) * 0.05, v("s5_push") - 0.1)
 t = tt(0.08); place(sfx, hp(rng.standard_normal(len(t)), 2000) * np.exp(-t*90) * 0.15, v("s5_cta") + 0.1)
 def write(name, mono):
     st = np.stack([mono, mono], 1); pk = np.abs(st).max()

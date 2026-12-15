@@ -1,18 +1,15 @@
 {
- "vo_offset": 0.5, "duration": 24.0, "fps": 30,
- "note": "VO-relative seconds from ElevenLabs word alignment; scene adds vo_offset.",
- "scenes": [
-  {"id":1,"start":0.0,"end":4.05},
-  {"id":2,"start":4.05,"end":8.5},
-  {"id":3,"start":8.5,"end":10.85},
-  {"id":4,"start":10.85,"end":17.85},
-  {"id":5,"start":17.85,"end":23.5}
- ],
+ "vo_offset": 0.5, "duration": 32.0, "fps": 30,
+ "note": "VO-relative seconds from ElevenLabs word alignment (take of 15 Dec 2026, 27.92 s); scene adds vo_offset.",
+ "glides": [[5.2,6.6],[12.65,13.95],[15.2,16.6]],
  "cues": {
-  "s1_w1":0.133, "s1_w2":0.72, "s1_w3":1.4, "s1_w4":2.0, "s1_key":3.12, "s1_end":3.92,
-  "s2_t":4.1, "s2_a":4.336, "s2_ax":5.0, "s2_b":5.44, "s2_bx":6.4, "s2_c":7.04, "s2_cx":7.9, "s2_end":8.32,
-  "s3_panel":8.613, "s3_shrink":9.35, "s3_logo":9.68, "s3_punch":10.24, "s3_end":10.68,
-  "s4_mt5":11.0, "s4_mt5b":11.28, "s4_acc":13.04, "s4_std":14.16, "s4_pro":14.88, "s4_ext":15.36, "s4_pick":16.16, "s4_hi":17.04,
-  "s5_wipe":17.85, "s5_logo":18.1, "s5_cta":18.96, "s5_url":19.28, "s5_warn":20.5
+  "s1_w":[0.133,0.4,0.72,1.4], "s1_h":[2.0,2.44], "s1_screens":[0.35,0.7,1.05,2.6,2.8], "s1_nums":3.44, "s1_key":4.48,
+  "s2_t":5.6, "s2_a":5.84, "s2_ax":6.6, "s2_b":6.88, "s2_bx":7.85, "s2_c":8.16, "s2_cx":9.5,
+  "s2_cut":10.6, "s2_n1":[10.693,10.84], "s2_n2":[11.76,11.9,12.0,12.16], "s2_key":12.52,
+  "s3_panel":13.05, "s3_w":[13.173,13.52], "s3_shrink":13.95, "s3_apc":14.24, "s3_prime":14.8,
+  "s4_h":[15.64,15.88], "s4_a":[16.72,17.08], "s4_b":[17.707,17.84,18.48,18.76], "s4_pc":18.7,
+  "s4_push":19.45, "s4_exec":20.0, "s4_fast":20.16, "s4_toast":20.45, "s4_back":21.15,
+  "s4_acc":21.333, "s4_std":22.48, "s4_pro":23.2, "s4_ext":23.68, "s4_pick":[24.4,24.6,24.75,24.96], "s4_hi":25.0,
+  "s5_push":25.85, "s5_logo":26.5, "s5_cta":27.12, "s5_url":27.45, "s5_warn":28.5
  }
 }
