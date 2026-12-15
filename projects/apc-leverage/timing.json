@@ -1,0 +1,14 @@
+{
+ "source": "ElevenLabs word alignment (eleven_v4, Jasmine Lebanese), audio/vo.mp3 24.76s",
+ "duration": 30.0,
+ "vo_offset": 0.5,
+ "cues": {
+  "s1_title": 0.08, "s1_lever": 0.96, "s1_sub": 1.64,
+  "s2_coin": 2.16, "s2_small": 2.72, "s2_lift": 3.227, "s2_t2": 3.84,
+  "s3_tag": 5.2, "s3_ratio": 6.68, "s3_coinlbl": 7.6, "s3_open": 8.76, "s3_blocklbl": 9.76, "s3_end": 11.04,
+  "s4_warn": 11.12, "s4_both": 12.52, "s4_both2": 13.04,
+  "s5_move": 14.36, "s5_pct": 15.2, "s5_against": 15.92, "s5_loss": 16.56, "s5_all": 17.52,
+  "s6_reset": 18.28, "s6_lev": 19.28, "s6_exp": 20.373, "s6_sl": 21.72,
+  "s7_learn": 22.68, "s7_logo": 23.64, "s7_cta": 24.3, "s7_url": 24.9, "s7_warn": 26.4
+ }
+}
