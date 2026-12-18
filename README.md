@@ -14,6 +14,7 @@
 | identities/ultima-markets.md | Ultima Markets | كحلي ليلي + ليموني `#C8FF00`، شريط عنوان مائل |
 | identities/apc-prime.md | APC PRIME | فاتح: أبيض + أخضر `#4CAF00`، عنصر 3D على قاعدة |
 | identities/startrader-v3.md | STARTRADER v3 | كحلي + تركواز `#16E9D7`، سطر أبيض + سطر تركواز |
+| identities/qfx-slash.md | QFX GROUP | أسود محايد + ذهبي الشعار `#F5CF6E`، خط مائل بزاوية الشعار، Readex Pro · أصول في `identities/qfx/` |
 
 ## الفيديوهات
 | الملف | الفيديو |
@@ -29,3 +30,4 @@
 | 1r-partner-program-reel-v2.mp4 | برنامج الشراكة · 1R Partners · أسلوب UI Collage |
 | 1r-partner-program-reel-v3.mp4 | برنامج الشراكة · 1R Partners · خلفية ثابتة (المعتمد) |
 | apc-prime-accounts.mp4 | حسابات APC Prime · بطاقات زجاجية · موسيقى فقط |
+| qfx-weekly-plan-reel.mp4 | الفرق بالخطة · QFX · هوية QFX Slash · شارت ذهب حقيقي · صوت عراقي + ترجمة |
