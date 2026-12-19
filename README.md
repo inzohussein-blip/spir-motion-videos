@@ -4,6 +4,8 @@
 - `motion/motion-graphics-guide.md`: خارطة/دليل جودة الموشن.
 - `motion/style-static-precision.md`: **القاعدة الافتراضية**: خلفية ثابتة، ونظام تخطيط وحركة موحّد.
 - `motion/style-glass-cards.md`: أسلوب بطاقات الحسابات الزجاجية (مرجع INZO).
+- `motion/style-spotlight-story.md`: أسلوب **حكاية تحت الضوء** (Spotlight Story): رسوم فلات بشخصيات بلا ملامح، ضوء مسرحي، سرد بالأسئلة، ختام بالتعليقات.
+- `motion/spotlight-story-cast.md`: طاقم الشخصيات ومكتبة الخلفيات وقوالب البرومبت للأسلوب.
 - `motion/style-ui-collage.md`: أسلوب UI Collage (مرفوض كحركة، والواجهات مقبولة مسطّحة).
 - `identities/`: هويات البراندات الجديدة.
 - `videos/`: الفيديوهات الكاملة النهائية (1080×1920).
